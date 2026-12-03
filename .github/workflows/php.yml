@@ -40,11 +40,11 @@ jobs:
         run: composer require phpunit/phpunit:^9
       - name: vendor/bin/phpunit
         run: vendor/bin/phpunit
-  build-unit-php5:
+  build-unit-php7:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        php-version: [ '5.6' ]
+        php-version: [ '7.0' ]
     name: PHP ${{ matrix.php-version }}
     steps:
       - uses: actions/checkout@v4
